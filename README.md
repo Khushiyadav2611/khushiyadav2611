@@ -19,7 +19,7 @@
 - 🧠 Certified by Google, Meta, Deloitte, and AWS
 - 💼 Completed an analytics internship at **Elevate Labs**
 - 🔭 Currently building a churn prediction model on the IBM Telco Customer Churn dataset
-- 📫 Open to Data Analyst roles — reach me on [LinkedIn]((https://www.linkedin.com/in/khushi-yadav-742360270/))
+- 📫 Open to Data Analyst roles — reach me on [LinkedIn](https://www.linkedin.com/in/khushi-yadav-742360270/)
 
 ---
 
